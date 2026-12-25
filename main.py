@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "You jammed a frozen waffle in sideways and held my lever "
-    "to 'help', so one corner burned black and the rest stayed "
-    "frozen: a portrait of your geometry."
+    "For years you've stabbed my slots with a butter knife, still "
+    "plugged in, to rescue stuck toast — today I burned it black "
+    "before you could operate again."
 )
 
 
