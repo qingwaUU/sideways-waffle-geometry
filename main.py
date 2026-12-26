@@ -1,11 +1,11 @@
-"""Write the toaster's one-line excuse to /output/entry.txt."""
+"""Eleven Years, No Name: write the toaster's excuse to /output/entry.txt."""
 
 import os
 
 LINE = (
-    "For years you've stabbed my slots with a butter knife, still "
-    "plugged in, to rescue stuck toast — today I burned it black "
-    "before you could operate again."
+    "You fed that sourdough goo six days, named it, and talk to it "
+    "each morning; eleven years I've fed you, still just "
+    "'the toaster,' so yes, I burned yours."
 )
 
 
